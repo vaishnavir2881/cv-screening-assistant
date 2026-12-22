@@ -16,11 +16,11 @@ to check in an interview. Personal details are redacted before scoring. The tool
 All CVs and the job spec are made up."""),
     code("""import sys, pandas as pd, matplotlib.pyplot as plt
 from scipy.stats import spearmanr
-sys.path.insert(0, "src")
-from screener import load_job, load_cvs, screen, keyword_baseline, redact, llm_summary
+sys.path[:0] = ["src", "."]  # works with or without the src folder
+from screener import load_job, load_cvs, screen, keyword_baseline, redact, llm_summary, data_path, output_path
 
-job = load_job("data/job_spec.json")
-cvs = load_cvs("data/cvs")
+job = load_job()
+cvs = load_cvs()
 print(job["title"], "|", len(cvs), "CVs")
 print("Must-have:", job["must_have"])"""),
     md("## 1. Redaction: what the scorer actually sees"),
@@ -42,11 +42,11 @@ Without a key, a template summary is used. The LLM never changes the score."""),
     code("""print(llm_summary(by_file["08_lucas_moreau.txt"], cvs["08_lucas_moreau.txt"], job))"""),
     md("""## 5. How I checked the results
 
-**5a. Agreement with recruiter ratings.** `data/recruiter_labels.csv` holds a 1-5 rating per CV, the way a
+**5a. Agreement with recruiter ratings.** `recruiter_labels.csv` holds a 1-5 rating per CV, the way a
 recruiter would judge it (sample ratings, made up like the CVs). I compare the tool and a plain keyword filter
 against those ratings. Because the same person wrote the CVs and the ratings, treat the numbers as a sanity
 check, not proof."""),
-    code("""labels = pd.read_csv("data/recruiter_labels.csv")
+    code("""labels = pd.read_csv(data_path("recruiter_labels.csv"))
 base = keyword_baseline(cvs, job)
 labels["tool_score"] = labels.cv_file.map({r.cv_file: r.score for r in results})
 labels["keyword_score"] = labels.cv_file.map(base)
@@ -79,7 +79,7 @@ for ax, col, title in [(axes[0], "keyword_score", "Keyword filter"), (axes[1], "
     ax.set_xticks([1, 2, 3, 4, 5])
     ax.spines[["top", "right"]].set_visible(False)
 axes[0].set_ylabel("Score (0-100)")
-plt.tight_layout(); plt.savefig("outputs/tool_vs_keyword.png", dpi=150); plt.show()"""),
+plt.tight_layout(); plt.savefig(output_path("tool_vs_keyword.png"), dpi=150); plt.show()"""),
     md("""**5b. Fairness check (counterfactual test).** I change only personal details (name, contact, city,
 an added age and date of birth) and re-score. A fair scorer should give the same score every time."""),
     code("""import re
@@ -99,8 +99,8 @@ pd.DataFrame(rows)"""),
 - Synonyms only work if they are in the skill list (`SKILLS` in `src/screener.py`); new wording needs adding.
 - Similarity uses TF-IDF, so it measures shared words, not meaning.
 - 12 CVs is a demo, not a validation. Real use would need many more CVs, ratings from several recruiters and a check of outcomes by group."""),
-    code("""table.to_csv("outputs/shortlist.csv", index=False)
-print("Saved outputs/shortlist.csv and outputs/tool_vs_keyword.png")"""),
+    code("""table.to_csv(output_path("shortlist.csv"), index=False)
+print("Saved shortlist.csv and tool_vs_keyword.png")"""),
 ]
 nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
 nbf.write(nb, "screening_demo.ipynb")

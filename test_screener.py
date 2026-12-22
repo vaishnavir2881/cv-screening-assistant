@@ -1,13 +1,14 @@
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "src"))
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "src"))  # folder layout
+sys.path.insert(0, str(HERE))                 # all files in one folder
 
 from screener import load_cvs, load_job, redact, screen, split_sections, match_skill, years_of_experience  # noqa: E402
 
-JOB = load_job(ROOT / "data" / "job_spec.json")
-CVS = load_cvs(ROOT / "data" / "cvs")
+JOB = load_job()
+CVS = load_cvs()
 
 
 def test_redaction_removes_personal_details():

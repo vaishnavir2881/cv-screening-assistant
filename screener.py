@@ -300,18 +300,44 @@ def _template_summary(result: Result) -> str:
 # ---------------------------------------------------------------------------
 # Loading helpers
 # ---------------------------------------------------------------------------
-def load_job(path: str | Path) -> dict:
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+def project_root() -> Path:
+    """Works with the folder layout (src/, data/cvs/) and with all files in one folder."""
+    here = Path(__file__).resolve().parent
+    return here.parent if here.name == "src" else here
 
 
-def load_cvs(folder: str | Path) -> dict[str, str]:
-    return {p.name: p.read_text(encoding="utf-8") for p in sorted(Path(folder).glob("*.txt"))}
+def data_path(name: str) -> Path:
+    """Find a data file such as job_spec.json in data/ or next to this script."""
+    root = project_root()
+    for candidate in (root / "data" / name, root / name):
+        if candidate.exists():
+            return candidate
+    raise FileNotFoundError(name)
+
+
+def cv_folder() -> Path:
+    root = project_root()
+    return root / "data" / "cvs" if (root / "data" / "cvs").exists() else root
+
+
+def output_path(name: str) -> Path:
+    root = project_root()
+    return root / "outputs" / name if (root / "outputs").exists() else root / name
+
+
+def load_job(path: str | Path | None = None) -> dict:
+    return json.loads(Path(path or data_path("job_spec.json")).read_text(encoding="utf-8"))
+
+
+def load_cvs(folder: str | Path | None = None) -> dict[str, str]:
+    """Load CVs named like 01_name.txt."""
+    files = sorted(Path(folder or cv_folder()).glob("[0-9][0-9]_*.txt"))
+    return {p.name: p.read_text(encoding="utf-8") for p in files}
 
 
 if __name__ == "__main__":
     import sys
-    root = Path(__file__).resolve().parent.parent
-    job = load_job(root / "data" / "job_spec.json")
-    cvs = load_cvs(sys.argv[1] if len(sys.argv) > 1 else root / "data" / "cvs")
+    job = load_job()
+    cvs = load_cvs(sys.argv[1] if len(sys.argv) > 1 else None)
     for r in screen(cvs, job):
         print(r.explanation(), "\n")

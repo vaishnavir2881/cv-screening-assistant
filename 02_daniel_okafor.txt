@@ -1,0 +1,19 @@
+Daniel Okafor
+d.okafor@example.com | +44 7700 900102 | Manchester
+
+SUMMARY
+Supply chain analyst who turns sales history into reliable plans. Comfortable with time-series methods and explaining numbers to non-analysts.
+
+EXPERIENCE
+Supply Chain Analyst — Northgate Garden Supplies | 2023 – Present
+- Produce statistical forecasting for garden furniture lines using exponential smoothing and seasonal decomposition (time-series forecasting).
+- Built Tableau dashboards tracking forecast accuracy and stock cover by region.
+- Query the ERP database with SQL to reconcile shipments against forecasts.
+Operations Analyst — Northgate Garden Supplies | 2022 – 2023
+- Maintained Excel models for replenishment and inventory planning.
+
+SKILLS
+SQL, Excel, Tableau, R, time-series analysis
+
+EDUCATION
+B.Sc. Mathematics, University of Leeds

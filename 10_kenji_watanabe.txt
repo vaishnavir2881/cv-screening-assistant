@@ -1,0 +1,19 @@
+Kenji Watanabe
+kenji.w@example.com | +81 90 5555 0110 | Osaka
+
+SUMMARY
+Demand planning lead with six years of experience across consumer durables.
+
+EXPERIENCE
+Demand Planning Lead — Sakura Home Appliances | 2022 – Present
+- Lead a team of four planners responsible for demand forecasting across 2,500 SKUs.
+- Chair the S&OP demand review and report forecast accuracy (MAPE, bias) to the executive team.
+- Piloted a machine learning forecast in Python that improved accuracy by 6 points for promoted items.
+Demand Planner — Sakura Home Appliances | 2020 – 2022
+- Built SQL data marts and Power BI forecast dashboards; maintained Excel planning models.
+
+SKILLS
+Demand forecasting, SQL, Python, Excel, S&OP, Power BI, machine learning, statistics
+
+EDUCATION
+B.Eng. Industrial Engineering, Osaka University

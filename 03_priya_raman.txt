@@ -1,0 +1,19 @@
+Priya Raman
+priya.r@example.com | +1 415 555 0103 | San Francisco
+
+SUMMARY
+Data scientist with five years building machine learning models in production.
+
+EXPERIENCE
+Data Scientist — Lumen Subscriptions | 2021 – Present
+- Developed gradient boosting churn models in Python; deployed with Airflow.
+- Designed A/B tests and statistics reporting for the product team.
+- Wrote SQL pipelines on Snowflake for feature engineering.
+Data Analyst — Lumen Subscriptions | 2020 – 2021
+- Built revenue reporting in Looker.
+
+SKILLS
+Python, SQL, machine learning, statistics, Snowflake, Airflow, Excel
+
+EDUCATION
+M.Sc. Statistics, UC Davis

@@ -1,0 +1,19 @@
+Tom Becker
+tom.becker@example.com | +49 151 5550104 | Berlin
+Date of birth: 14/03/1990
+
+SUMMARY
+Motivated team player looking for a move into analytics.
+
+EXPERIENCE
+Assistant Store Manager — CityMart Retail | 2022 – Present
+- Supervised a team of 12 sales associates and managed shift rotas.
+- Handled customer complaints and in-store promotions.
+Sales Associate — CityMart Retail | 2021 – 2022
+- Restocked shelves and operated the till.
+
+SKILLS
+Demand forecasting, SQL, Excel, Python, S&OP, SAP, Power BI, Tableau, statistics, machine learning, stakeholder management, inventory management
+
+EDUCATION
+Online certificate in Data Analytics (in progress)

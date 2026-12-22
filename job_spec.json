@@ -1,0 +1,8 @@
+{
+  "title": "Demand Planning Analyst",
+  "company": "Harbor Home Goods (fictional)",
+  "min_years_experience": 2,
+  "must_have": ["demand forecasting", "sql", "excel"],
+  "nice_to_have": ["python", "s&op", "sap", "power bi", "tableau", "statistics", "machine learning", "stakeholder management", "inventory management"],
+  "description": "We are looking for a Demand Planning Analyst to build and maintain SKU-level demand forecasts for our outdoor furniture and storage range. You will analyse sales history and promotions, run the monthly S&OP forecast review with commercial and supply teams, and monitor forecast accuracy (MAPE, bias). Strong SQL and Excel are required; Python, SAP and BI tools such as Power BI or Tableau are a plus. Experience with seasonality, statistical forecasting and inventory planning is valued."
+}

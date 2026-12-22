@@ -1,0 +1,17 @@
+Elena Petrova
+elena.p@example.com | +359 88 555 0109 | Sofia
+
+SUMMARY
+Financial analyst with four years of budgeting and reporting experience.
+
+EXPERIENCE
+Financial Analyst — Balkan Building Materials | 2022 – Present
+- Prepare quarterly revenue forecasting and budget variance analysis in Excel.
+- Built Power BI dashboards for the CFO and wrote SQL queries for monthly close.
+- Present results to department heads (stakeholder management).
+
+SKILLS
+Excel, SQL, Power BI, financial modelling
+
+EDUCATION
+B.Sc. Finance, University of National and World Economy

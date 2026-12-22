@@ -1,0 +1,16 @@
+Sara Levi
+sara.levi@example.com | +972 52 555 0105 | Haifa
+
+SUMMARY
+Recent graduate and junior analyst focused on forecasting and reporting.
+
+EXPERIENCE
+Junior Demand Analyst — Galil Kitchenware | 2025 – Present
+- Support the demand forecasting process for 300 SKUs; update baseline forecasts in Excel.
+- Build Power BI reports on forecast accuracy and write SQL extracts for the planning team.
+
+SKILLS
+Demand forecasting, SQL, Excel, Power BI, Python (basic)
+
+EDUCATION
+B.A. Economics and Statistics, University of Haifa, 2024

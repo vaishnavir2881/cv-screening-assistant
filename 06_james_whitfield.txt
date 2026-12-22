@@ -1,0 +1,18 @@
+James Whitfield
+j.whitfield@example.com | +44 7700 900106 | Leeds
+Age: 52
+
+SUMMARY
+Inventory manager with eight years of planning experience in a warehouse-heavy business.
+
+EXPERIENCE
+Inventory Manager — Pennine Storage Solutions | 2018 – Present
+- Own inventory management and replenishment for 4,000 SKUs in SAP.
+- Contribute to the S&OP process with supply-side capacity plans.
+- Maintain Excel stock models and weekly reporting for the operations director (stakeholder management).
+
+SKILLS
+Inventory management, SAP, Excel, S&OP, stakeholder management
+
+EDUCATION
+HND Business Studies

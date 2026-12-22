@@ -1,0 +1,13 @@
+CV,Score,Recommendation,Years,Flags
+01_maya_cohen.txt,87.3,Advance,5.9,
+10_kenji_watanabe.txt,82.3,Advance,6.9,
+02_daniel_okafor.txt,77.1,Advance,4.9,
+08_lucas_moreau.txt,77.0,Advance,3.9,
+05_sara_levi.txt,72.9,Review,1.9,Below the 2-year minimum (1.9 years)
+09_elena_petrova.txt,64.0,Review,4.9,
+03_priya_raman.txt,45.6,Review,6.9,Missing must-have: demand forecasting
+04_tom_becker.txt,44.4,Not now,5.9,12 skills are listed but not shown in experience — check in interview
+06_james_whitfield.txt,44.2,Not now,8.9,"Missing must-have: demand forecasting, sql"
+11_noa_friedman.txt,34.8,Not now,4.9,"Missing must-have: demand forecasting, excel"
+07_aisha_khan.txt,32.2,Not now,4.9,"Missing must-have: demand forecasting, sql"
+12_carlos_mendes.txt,31.8,Not now,3.9,"Missing must-have: demand forecasting, sql"

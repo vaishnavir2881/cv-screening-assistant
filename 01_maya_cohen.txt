@@ -1,0 +1,19 @@
+Maya Cohen
+maya.cohen@example.com | +972 50 555 0101 | Tel Aviv
+
+SUMMARY
+Demand planner with four years in fast-moving consumer goods. I own SKU-level forecasts for a seasonal portfolio and lead the monthly S&OP demand review.
+
+EXPERIENCE
+Demand Planner — Brightline Consumer Products | 2022 – Present
+- Build weekly demand forecasting models for 1,200 SKUs in Python and SAP APO, cutting MAPE from 34% to 22%.
+- Run the monthly S&OP demand consensus meeting with sales, marketing and supply teams (stakeholder management).
+- Write SQL queries against the sales data warehouse to measure promotion uplift and forecast bias.
+Junior Planning Analyst — Brightline Consumer Products | 2021 – 2022
+- Maintained Excel forecast templates and safety stock calculations for inventory management.
+
+SKILLS
+Demand forecasting, SQL, Excel, Python, SAP APO, S&OP, Power BI, statistics
+
+EDUCATION
+B.Sc. Industrial Engineering and Management, Tel Aviv University

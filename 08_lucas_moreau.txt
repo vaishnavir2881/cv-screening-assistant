@@ -1,0 +1,18 @@
+Lucas Moreau
+lucas.moreau@example.com | +33 6 55 50 01 08 | Lyon
+
+SUMMARY
+Demand planner in home and garden retail, strong on process and cross-team alignment.
+
+EXPERIENCE
+Demand Planner — Maison Jardin | Jun 2024 – Present
+- Own demand forecasting for outdoor furniture, adjusting for weather and promotions in SAP IBP.
+- Prepare the demand section of the monthly S&OP pack and align numbers with category managers (stakeholder management).
+Planning Assistant — Maison Jardin | Jan 2023 – Jun 2024
+- Pulled sales data with SQL and maintained Excel forecast files.
+
+SKILLS
+Demand forecasting, SAP IBP, Excel, SQL, S&OP
+
+EDUCATION
+Master in Supply Chain Management, EM Lyon

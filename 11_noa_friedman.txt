@@ -1,0 +1,16 @@
+Noa Friedman
+noa.f@example.com | +972 54 555 0111 | Jerusalem
+
+SUMMARY
+Backend software engineer interested in data products.
+
+EXPERIENCE
+Software Engineer — Orbit Payments | 2022 – Present
+- Build payment APIs in Python and Go; design PostgreSQL schemas and SQL migrations.
+- On-call for production services.
+
+SKILLS
+Python, Go, SQL, Docker, Kubernetes
+
+EDUCATION
+B.Sc. Computer Science, Hebrew University

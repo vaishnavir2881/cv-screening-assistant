@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+scipy
+matplotlib
+jupyter
+pytest
+anthropic  # optional, only for the LLM summary step
